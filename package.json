@@ -1,0 +1,15 @@
+{
+  "name": "bango-api",
+  "version": "0.0.1",
+  "description": "Official SDK package for Bango API (https://bango-api.jp) — placeholder for planned TypeScript and Python SDK releases",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taku1211/bango-api.git"
+  },
+  "homepage": "https://bango-api.jp",
+  "bugs": {
+    "url": "https://github.com/taku1211/bango-api/issues"
+  },
+  "keywords": ["bango-api", "sdk", "typescript", "python", "invoice", "corporate-number", "japan"]
+}
